@@ -40,13 +40,15 @@ sudo cat /home/admin/.ssh/authorized_keys AgrofrutSSH.pub
 y pegar el contenido en una nueva linea del archivo
 nano /home/admin/.ssh/authorized_keys
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/917ef5a9-c644-4cde-9dd2-27121508d055/2d8fd096-c85f-4625-9760-f1a655440ce8/Untitled.png)
+<img width="1898" height="940" alt="Untitled (1)" src="https://github.com/user-attachments/assets/886ea756-1190-4d76-9aea-38a112941ee8" />
+
 
 ## crear nodo
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/917ef5a9-c644-4cde-9dd2-27121508d055/fcb6bc87-b386-4313-86e2-a3bcff337861/Untitled.png)
+<img width="1019" height="921" alt="Untitled (2)" src="https://github.com/user-attachments/assets/4d6a3f67-de8a-4e3e-b2e3-9c6e8bbfb109" />
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/917ef5a9-c644-4cde-9dd2-27121508d055/db1b9224-9453-4d46-95cf-8ae8bb16049f/Untitled.png)
+<img width="1914" height="890" alt="Untitled (3)" src="https://github.com/user-attachments/assets/e64f73e5-dddc-4ac0-b3e0-f392a72bd24a" />
+
 
 antes de lanzar en agente hay que instalar java desde 
 
