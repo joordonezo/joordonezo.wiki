@@ -1,4 +1,4 @@
-server {
+`server {
     listen 80;
     server_name api.blocktrace.traksoft.co www.api.blocktrace.traksoft.co;
 
@@ -22,4 +22,4 @@ server {
         proxy_set_header Host $host;
         proxy_cache_bypass $http_upgrade;
     }
-}
+}`
